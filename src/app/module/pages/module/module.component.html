@@ -1,0 +1,54 @@
+<div class="p-6 bg-mirage min-h-screen text-mid-gray">
+	<div class="flex justify-between items-center mb-6">
+		<h1 class="text-2xl font-bold text-white">Módulos</h1>
+		<button class="bg-east-bay hover:bg-fiord text-white px-4 py-2 rounded shadow flex items-center gap-2 transition-colors"><span class="material-icons">add</span> Nuevo</button>
+	</div>
+
+	<div class="bg-martinique rounded-lg shadow-lg overflow-hidden border border-fiord">
+		<table class="w-full text-left border-collapse">
+			<thead>
+				<tr class="bg-fiord text-white border-b border-east-bay">
+					<th class="p-4 font-semibold">Nombre</th>
+					<th class="p-4 font-semibold">Descripción</th>
+					<th class="p-4 font-semibold">Activo</th>
+					<th class="p-4 font-semibold text-center">Acciones</th>
+				</tr>
+			</thead>
+			<tbody>
+				@if (modules() === undefined) {
+					<tr>
+						<td colspan="4" class="p-8 text-center">
+							<span class="material-icons animate-spin text-4xl text-east-bay">sync</span>
+						</td>
+					</tr>
+				} @else {
+					@for (module of modules(); track module.id) {
+						<tr class="border-b border-fiord hover:bg-mirage transition-colors">
+							<td class="p-4 text-white">{{ module.name }}</td>
+							<td class="p-4">{{ module.description }}</td>
+							<td class="p-4">
+								<span class="px-2 py-1 rounded text-xs text-white" [class.bg-green-600]="module.active" [class.bg-red-600]="!module.active">
+									{{ module.active ? "Sí" : "No" }}
+								</span>
+							</td>
+							<td class="p-4 text-center">
+								<div class="flex justify-center gap-2">
+									<button class="text-orange-400 hover:text-orange-300 transition-colors" title="Editar">
+										<span class="material-icons">edit</span>
+									</button>
+									<button class="text-red-500 hover:text-red-400 transition-colors" title="Eliminar">
+										<span class="material-icons">delete</span>
+									</button>
+								</div>
+							</td>
+						</tr>
+					} @empty {
+						<tr>
+							<td colspan="4" class="p-8 text-center text-lg">Sin registros</td>
+						</tr>
+					}
+				}
+			</tbody>
+		</table>
+	</div>
+</div>
