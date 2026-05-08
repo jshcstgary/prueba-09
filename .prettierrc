@@ -1,6 +1,9 @@
 {
-  "printWidth": 100,
-  "singleQuote": true,
+  "tabWidth": 4,
+  "useTabs": true,
+  "singleQuote": false,
+  "trailingComma": "none",
+  "printWidth": 9999,
   "overrides": [
     {
       "files": "*.html",

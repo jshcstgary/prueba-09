@@ -6,7 +6,8 @@
     "start": "pnpm dlx @angular/cli serve",
     "build": "pnpm dlx @angular/cli build",
     "watch": "pnpm dlx @angular/cli build --watch --configuration development",
-    "test": "pnpm dlx @angular/cli test"
+    "test": "pnpm dlx @angular/cli test",
+    "format": "prettier --write \"**/*.{js,ts,html,css,json}\""
   },
   "private": true,
   "packageManager": "pnpm@10.12.4",
@@ -24,9 +25,12 @@
     "@angular/build": "21.2.10",
     "@angular/cli": "21.2.10",
     "@angular/compiler-cli": "21.2.0",
+    "@tailwindcss/postcss": "4.2.4",
     "jsdom": "28.0.0",
     "msw": "2.14.5",
+    "postcss": "8.5.14",
     "prettier": "3.8.1",
+    "tailwindcss": "4.2.4",
     "typescript": "5.9.2",
     "vitest": "4.0.8"
   }
