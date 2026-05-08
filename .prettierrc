@@ -1,15 +1,15 @@
 {
-  "tabWidth": 4,
-  "useTabs": true,
-  "singleQuote": false,
-  "trailingComma": "none",
-  "printWidth": 9999,
-  "overrides": [
-    {
-      "files": "*.html",
-      "options": {
-        "parser": "angular"
-      }
-    }
-  ]
+	"tabWidth": 4,
+	"useTabs": true,
+	"singleQuote": false,
+	"trailingComma": "none",
+	"printWidth": 9999,
+	"overrides": [
+		{
+			"files": "*.html",
+			"options": {
+				"parser": "angular"
+			}
+		}
+	]
 }

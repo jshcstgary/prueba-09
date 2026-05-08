@@ -1,11 +1,11 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal } from "@angular/core";
 
 @Component({
-  selector: 'app-root',
-  templateUrl: './app.html',
-  standalone: false,
-  styles: []
+	selector: "app-root",
+	templateUrl: "./app.html",
+	standalone: false,
+	styles: []
 })
 export class App {
-  protected readonly title = signal('prueba-frontend-09');
+	protected readonly title = signal("prueba-frontend-09");
 }
